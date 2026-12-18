@@ -1,2 +1,2 @@
 # qure-revision
-Qureo Revision (Cahpters 1 : 17)
+Qureo Revision (Cahpters 1 only)
